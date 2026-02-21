@@ -1,0 +1,27 @@
+Classification:
+  personRelation:
+    relation_name:
+      description: 判断聊天记录中的主人公之间是什么关系
+      field_type: list[str]
+      options:
+        - 亲密
+        - 同事
+        - 暧昧
+        - 朋友
+        - 家人
+        - 邻居
+        - 熟人
+        - 商业伙伴
+        - 学校同学
+        - 师生关系
+        - 竞争对手
+        - 服务与被服务关系
+      mandatory: true
+    reason:
+      description: 做出该判断的详细步骤原因
+      field_type: str
+      mandatory: true
+    possibility:
+      description: 关系的可能性
+      field_type: dict
+      mandatory: true
